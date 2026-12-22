@@ -1,41 +1,22 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EF0307&random=false&width=435&lines=Hej%2C+I'm+Benji+🦝)](https://git.io/typing-svg)
+![BenjiTrapp · Chaotic Good Raccoon · Red Team, Purple Teaming and CSIRT · Leverkusen, Germany. Animated raccoon over the Rhine.](assets/chaotic-good-raccoon.gif)
 
-### About me👋
+**Hi, I’m Benji.** I used to work on a Red Team. Now I work in a CSIRT. I still build my own tools, but these days my favourite part is opening the logs and asking *“Could I have spotted myself?”*
 
-- 🔮 Daywalker in Cybersecurity: Navigating the thin line between the Red and Blue worlds
-- 🔭 Breaking things by night, architecting resilience by day — merging offensive tradecraft with structural defense
-- 🌱 Deepening the rabbit hole: Advanced Malware Dev, Cloud-Native CTI, Kubernetes internals, and Python/Go tooling
-- 💬 Ask me about: Offense-Informed Defense, Cyber Defense Strategy, Red Teaming, DevSecOps, Cloud & K8s Security, CI/CD Security Pipelines (Compliance as Code, Vulnerability Management)
-- ⚓ Benji's Denkarium / Pensieve: [benjitrapp.github.io](https://benjitrapp.github.io)
-  
+## Field notes
 
-#### How to Reach Me?
+![Three projects illustrated with a Raspberry Pi, a peer network and a malware analysis workstation](assets/field-notes.png)
 
-[![Twitter](https://img.shields.io/badge/-TWITTER-0077B5?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/spreadthekaozz)
-[![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benjamin-yves-trapp/)
-[![Website](https://img.shields.io/badge/-WEBSITE-0077B5?style=for-the-badge&logo=jekyll&logoColor=white)](https://benjitrapp.github.io)
+**01 · Would you notice an extra device under your desk?**  `Raspberry Pi` `Python`  
+[TrashPandaPaws](https://github.com/BenjiTrapp/TrashPandaPaws) is my Raspberry Pi experiment in physical network visibility. [Hardware notes](https://benjitrapp.github.io/trashpandapaws-network-implant/)
 
+**02 · Can two operators disagree about the network and both be right?**  `Go` `Rust`  
+That question came up while I was building [RaccoonsDen](https://github.com/BenjiTrapp/RaccoonsDen) in Go and Rust. [Design notes](https://benjitrapp.github.io/raccoons-den/)
 
-#### Tech Stack
+**03 · Which event made the sandbox call a file malicious?**  `Windows 11` `ETW` `YARA`  
+I built the [Transportable Detonation Chamber](https://github.com/BenjiTrapp/transportable-detonation-chamber) to trace a verdict back to the evidence. [Lab notes](https://benjitrapp.github.io/transportable-detonation-chamber-lab/)
 
-<!-- https://github.com/Ileriayo/markdown-badges -->
-<img src="https://img.shields.io/badge/AWS%20-%23FF9900.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/kubernetes%20-%23326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>&nbsp;
-<img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>&nbsp;
-<img src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor"/>&nbsp;
-<img src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=parrotsecurity&logoColor"/>&nbsp;
-<img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white"/>&nbsp;
-<img src="https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch"/>&nbsp;
+---
+
+**Want to compare notes?** I’m especially interested in joint research and talks on Windows telemetry, malware analysis and purple teaming.
+
+[Benji’s Denkarium](https://benjitrapp.github.io/) · [LinkedIn](https://www.linkedin.com/in/benjamin-yves-trapp-051781153/) · [All repositories](https://github.com/BenjiTrapp?tab=repositories)
