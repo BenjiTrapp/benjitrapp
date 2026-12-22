@@ -1,6 +1,12 @@
-![BenjiTrapp · Chaotic Good Raccoon · Red Team, Purple Teaming and CSIRT · Leverkusen, Germany. Animated raccoon over the Rhine.](assets/chaotic-good-raccoon.gif)
+[![BenjiTrapp · Chaotic Good Raccoon · Red Team, Purple Teaming and CSIRT · Leverkusen, Germany. Visit my blog, Benji’s Denkarium.](assets/chaotic-good-raccoon.gif)](https://benjitrapp.github.io/)
 
 **Hi, I’m Benji.** I used to work on a Red Team. Now I work in a CSIRT. I still build my own tools, but these days my favourite part is opening the logs and asking *“Could I have spotted myself?”*
+
+## [Benji’s Denkarium · Security blog ↗](https://benjitrapp.github.io/)
+
+I wrote my [Splunk cheat sheet](https://benjitrapp.github.io/defenses/2022-08-25-Splunk-Cheatsheet/) after one too many trips through the docs. My blog is full of notes I wish I’d had open in another tab.
+
+[Windows internals with ETW](https://benjitrapp.github.io/defenses/2024-02-11-etw/) · [CloudTrail events for incident response](https://benjitrapp.github.io/defenses/2023-06-30-AWS-cloudtrail-ir/) · [All posts →](https://benjitrapp.github.io/)
 
 ## Field notes
 
@@ -15,6 +21,19 @@ That question came up while I was building [RaccoonsDen](https://github.com/Benj
 **03 · Which event made the sandbox call a file malicious?**  `Windows 11` `ETW` `YARA`  
 I built the [Transportable Detonation Chamber](https://github.com/BenjiTrapp/transportable-detonation-chamber) to trace a verdict back to the evidence. [Lab notes](https://benjitrapp.github.io/transportable-detonation-chamber-lab/)
 
+## More tools from my lab
+
+| Project | What you can do with it |
+| --- | --- |
+| [RaccoonIR](https://github.com/BenjiTrapp/incident-response-playbooks) | Design an [incident response playbook](https://benjitrapp.github.io/RaccoonIR/) and track how evidence moves between responders. |
+| [PurpleSkjaldborg](https://github.com/BenjiTrapp/PurpleSkjaldborg) | Map attack paths and defensive controls in the [same threat model](https://benjitrapp.github.io/purple-skjaldborg/). |
+| [IP to CloudProvider](https://github.com/BenjiTrapp/ip-to-cloudprovider) | Match an [IP address to a cloud provider](https://benjitrapp.github.io/ip2cloudprovider/) using local data. |
+| [AWS Threat Hunting](https://github.com/BenjiTrapp/aws-threat-hunting) | Investigate [CloudTrail activity](https://benjitrapp.github.io/aws-threat-hunting/) in a Jupyter notebook. |
+| [Splunk BOTS](https://github.com/BenjiTrapp/splunk-bots-docker) | Practise investigations with Splunk’s Boss of the SOC datasets in Docker. |
+| [Boxed REMnux](https://github.com/BenjiTrapp/boxed-remnux) | Open a REMnux malware analysis desktop in your browser. |
+| [CVE PrioMarble](https://github.com/BenjiTrapp/cve-prio-marble) | Use CVSS, EPSS and CISA KEV to [decide what to patch first](https://benjitrapp.github.io/cve-prio-marble/). |
+| [CISA KEV Scraper](https://github.com/BenjiTrapp/cisa-known-vuln-scraper) | Keep a daily copy of [CISA’s KEV catalogue](https://benjitrapp.github.io/cisa-kev/) for offline lookups. |
+
 ---
 
 #### How to Reach Me?
@@ -23,7 +42,7 @@ I built the [Transportable Detonation Chamber](https://github.com/BenjiTrapp/tra
 
 [![Twitter](https://img.shields.io/badge/Twitter-0077B5?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/spreadthekaozz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/benjamin-yves-trapp/)
-[![Website](https://img.shields.io/badge/Website-0077B5?style=for-the-badge&logo=jekyll&logoColor=white)](https://benjitrapp.github.io)
+[![Blog](https://img.shields.io/badge/Blog-0077B5?style=for-the-badge&logo=jekyll&logoColor=white)](https://benjitrapp.github.io)
 [![All repositories](https://img.shields.io/badge/All%20repositories-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BenjiTrapp?tab=repositories)
 
 #### Tech Stack
