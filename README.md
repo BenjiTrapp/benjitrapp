@@ -2,11 +2,7 @@
 
 **Hi, I’m Benji.** I used to work on a Red Team. Now I work in a CSIRT. I still build my own tools, but these days my favourite part is opening the logs and asking *“Could I have spotted myself?”*
 
-## [Benji’s Denkarium · Security blog ↗](https://benjitrapp.github.io/)
-
-I wrote my [Splunk cheat sheet](https://benjitrapp.github.io/defenses/2022-08-25-Splunk-Cheatsheet/) after one too many trips through the docs. My blog is full of notes I wish I’d had open in another tab.
-
-[Windows internals with ETW](https://benjitrapp.github.io/defenses/2024-02-11-etw/) · [CloudTrail events for incident response](https://benjitrapp.github.io/defenses/2023-06-30-AWS-cloudtrail-ir/) · [All posts →](https://benjitrapp.github.io/)
+[![Read Benji’s Denkarium, my security blog](assets/denkarium.webp)](https://benjitrapp.github.io/)
 
 ## Field notes
 
