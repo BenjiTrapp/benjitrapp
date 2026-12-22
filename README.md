@@ -34,7 +34,6 @@ I built the [Transportable Detonation Chamber](https://github.com/BenjiTrapp/tra
 
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=65E34B)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-123D8C?style=for-the-badge)
 ![Prometheus](https://img.shields.io/badge/Prometheus-D54822?style=for-the-badge&logo=prometheus&logoColor=white)
 
 **Endpoint detection & response**
