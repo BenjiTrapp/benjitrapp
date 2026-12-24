@@ -36,7 +36,6 @@ I built the [Transportable Detonation Chamber](https://github.com/BenjiTrapp/tra
 
 **Want to compare notes?** I’m especially interested in joint research and talks on Windows telemetry, malware analysis and purple teaming.
 
-[![Twitter](https://img.shields.io/badge/Twitter-0077B5?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/spreadthekaozz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/benjamin-yves-trapp/)
 [![Blog](https://img.shields.io/badge/Blog-0077B5?style=for-the-badge&logo=jekyll&logoColor=white)](https://benjitrapp.github.io)
 [![All repositories](https://img.shields.io/badge/All%20repositories-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BenjiTrapp?tab=repositories)
